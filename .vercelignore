@@ -1,0 +1,9 @@
+node_modules/
+.git/
+test-results/
+playwright-report/
+tests/
+playwright.config.js
+.env*
+ASSETS.md
+README.md
