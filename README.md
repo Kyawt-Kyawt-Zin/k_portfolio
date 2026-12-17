@@ -30,7 +30,8 @@ UI tests currently use installed Microsoft Edge; change `channel` in `playwright
 - `src/styles.css`: custom presentation and Tailwind theme.
 - `public/kyawt-developer-cv.pdf`: the corrected user-supplied `kyawt-developer-cv (2).pdf`, served unchanged under a stable download name. Replace this file with a newer supplied CV when needed.
 - `public/resume.html`: accessible HTML view of the supplied CV. Keep its content and `shared/cv.js` in sync with the supplied PDF; do not regenerate or overwrite the original PDF.
-- `public/images/`: the cleaned personal portrait in 400px, 640px and 960px WebP sizes, selected by the browser with `srcset` and `sizes`. Only the date/time stamp was requested for removal; no face retouching was requested. The image was edited with the built-in image tool, then resized and encoded for web delivery. Project cards use CSS identity illustrations, explicitly labeled; they are not screenshots of the applications.
+- `public/images/`: the cleaned personal portrait in 400px, 640px and 960px WebP sizes, selected by the browser with `srcset` and `sizes`. Only the date/time stamp was requested for removal; no face retouching was requested. The image was edited with the built-in image tool, then resized and encoded for web delivery.
+- `public/images/projects/`: actual screenshots and original logos for Golden Loom Myanmar, FutureBloom and QK Clearance. See `ASSETS.md` for sources. The other three cards retain their labeled CSS illustrations.
 
 
 Project descriptions use the original portfolio, public repository READMEs and the local QK project README. Biography, work history, degree wording and languages use the user-supplied `kyawt-developer-cv.pdf`, which takes precedence over the former portfolio content. No statistics, testimonials or employment history have been invented. QK remains marked in development, with no public demo or private repository link.

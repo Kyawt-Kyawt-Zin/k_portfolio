@@ -9,12 +9,20 @@ const emailLink = `mailto:${profile.email}`;
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 
 function ProjectArt({ project, large = false }) {
+  if (project.preview) {
+    return <div className={`project-art project-preview preview-${project.theme} ${large ? 'art-large' : ''}`} aria-hidden="true">
+      <div className="preview-brand">
+        <img className={`preview-logo ${project.theme === 'gold' ? 'preview-emblem' : ''}`} src={project.preview.logo} alt="" loading="lazy" decoding="async"/>
+        {project.theme === 'gold' && <span className="preview-wordmark">Golden Loom<br/>Myanmar</span>}
+        <span className="preview-number">0{projects.indexOf(project) + 1}</span>
+      </div>
+      <div className="preview-window"><div className="preview-browser"><span/><span/><span/><small>{project.preview.label}</small></div><img className="preview-screen" src={project.preview.image} alt="" width="1200" height="750" loading="lazy" decoding="async"/></div>
+      <span className="preview-caption">{project.preview.caption}</span>
+    </div>;
+  }
   return <div className={`project-art art-${project.theme} ${large ? 'art-large' : ''}`} aria-hidden="true">
     <div className="art-caption"><span>{project.kind}</span><span>0{projects.indexOf(project) + 1} / K.</span></div>
-    {project.theme === 'gold' ? <div className="loom-scene"><div className="loom-wordmark">GOLDEN LOOM<span>M Y A N M A R</span></div><div className="fabric fabric-one"/><div className="fabric fabric-two"/><div className="loom-label">Woven with tradition.<br/>Made for today.</div><div className="art-round">GL</div></div>
-      : project.theme === 'bloom' ? <div className="bloom-scene"><div className="bloom-flower">✳</div><div className="bloom-brand">Future<span>Bloom.</span></div><div className="bloom-note">A little progress.<br/>A brighter future.</div><div className="bloom-lines"><i/><i/><i/></div></div>
-      : project.theme === 'qk' ? <div className="qk-scene"><div className="qk-sticker">SMART FINDS.<br/>LESS WASTE.</div><strong>QK<span>clearance store</span></strong><div className="qk-lines"/><div className="art-round">AED</div></div>
-      : project.theme === 'coffee' ? <div className="small-art"><span className="coffee-steam">≈</span><strong>Serene Sips<span>A moment, just for you.</span></strong><div className="coffee-cup"/></div>
+    {project.theme === 'coffee' ? <div className="small-art"><span className="coffee-steam">≈</span><strong>Serene Sips<span>A moment, just for you.</span></strong><div className="coffee-cup"/></div>
       : project.theme === 'academy' ? <div className="small-art academy-art"><Code2 size={40}/><strong>CreaNova<span>Learn. Create. Grow.</span></strong><div className="academy-dots"/></div>
       : <div className="small-art portfolio-art"><span className="code-symbol">&lt;K /&gt;</span><strong>Ideas into<br/>interfaces.</strong><span className="portfolio-art-foot">REACT / TAILWIND / NODE.JS</span></div>}
     <span className="art-note">Project identity illustration</span>

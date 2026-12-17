@@ -12,6 +12,7 @@ export const projects = [
   {
     id: 'golden-loom', title: 'Golden Loom Myanmar', category: 'Full-stack',
     kind: 'E-COMMERCE', theme: 'gold', featured: true, status: 'Live demo',
+    preview: { image: '/images/projects/golden-loom-preview.webp', logo: '/images/projects/golden-loom-logo.webp', label: 'golden-loom-myanmar.vercel.app', caption: 'Actual storefront preview' },
     summary: 'A digital storefront connecting a Myanmar brand with its customers.',
     description: 'An e-commerce application combining a React storefront with a Node.js and Express API, MySQL data storage and a separate admin dashboard.',
     stack: ['React', 'Node.js', 'Express', 'MySQL'],
@@ -26,6 +27,7 @@ export const projects = [
   {
     id: 'future-bloom', title: 'FutureBloom', category: 'Frontend',
     kind: 'EDUCATION', theme: 'bloom', featured: true, status: 'Live demo',
+    preview: { image: '/images/projects/future-bloom-preview.webp', logo: '/images/projects/future-bloom-logo.webp', label: 'future-bloom.vercel.app', caption: 'Actual homepage preview' },
     summary: 'A shared space for students, teachers and parents to stay connected.',
     description: 'An educational management and study-tracking interface with dedicated areas for students, teachers and parents.',
     stack: ['HTML', 'CSS', 'JavaScript'],
@@ -38,6 +40,7 @@ export const projects = [
   {
     id: 'qk-clearance', title: 'QK Clearance Store', category: 'Full-stack',
     kind: 'RETAIL & OPERATIONS', theme: 'qk', featured: true, status: 'In development',
+    preview: { image: '/images/projects/qk-clearance-preview.webp', logo: '/images/projects/qk-logo.svg', label: 'QK Clearance · Development preview', caption: 'Actual local storefront · Sample products' },
     summary: 'A clearance grocery storefront built around practical shop operations.',
     description: 'A local development prototype for a Dubai grocery clearance shop, with a customer storefront and a protected staff dashboard. The project is not yet accepting live orders.',
     stack: ['JavaScript', 'Node.js', 'REST API', 'AWS CDK'],
